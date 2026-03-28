@@ -1,0 +1,19 @@
+/target
+**/*.rs.bk
+**/*.log
+Cargo.lock
+.idea
+.vscode
+.DS_Store
+*.exe
+*.pdb
+*.ilk
+*.idb
+*.cache
+
+# в случае использования Windows
+Thumbs.db
+Desktop.ini
+
+#    библиотечные артефакты
+pkg/

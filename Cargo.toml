@@ -1,0 +1,11 @@
+[package]
+name = "chat_app"
+version = "0.1.0"
+edition = "2021"
+authors = ["Me"]
+
+[dependencies]
+clap = { version = "4.3", features = ["derive"] }
+tokio = { version = "1.40", features = ["full"] }
+colored = "2.0"
+whoami = "1.2"
